@@ -1,0 +1,367 @@
+:root {
+  --espresso: #3E2723;  
+  --peony: #F4C9D6;     
+  --blanco: #FFFFFF;    
+  --rojo: #B3112F;      
+  --radio: 1.5rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--blanco);
+  color: var(--espresso);
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--espresso);
+  line-height: 1.15;
+}
+
+a {
+  color: var(--espresso);
+}
+
+a:hover {
+  color: var(--rojo);
+}
+
+/* Especie de menú */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  background-color: var(--blanco);
+  padding: 0.75rem 0;
+}
+
+.navbar > .container {
+  width: calc(100% - 1.5rem);
+  background-color: var(--peony);
+  border-radius: 2rem;
+  padding: 0.5rem 1.5rem;
+}
+
+.navbar-brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--espresso);
+}
+
+.navbar .navbar-nav .nav-link {
+  color: var(--espresso);
+  border-radius: 2rem;
+  padding: 0.4rem 1rem;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  background-color: var(--blanco);
+  color: var(--espresso);
+}
+
+/* Inicio */
+.hero {
+  padding: 2rem 0 3rem;
+}
+
+.panel-hero {
+  background-color: var(--peony);
+  border-radius: var(--radio);
+  padding: 3rem 2rem;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+}
+
+.hero img {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: var(--radio);
+}
+
+.etiqueta {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--rojo);
+}
+
+.boton {
+  background-color: var(--espresso);
+  color: var(--blanco);
+  border: 2px solid var(--espresso);
+  border-radius: 50rem;
+  padding: 0.7rem 1.8rem;
+}
+
+.boton:hover {
+  background-color: var(--rojo);
+  border-color: var(--rojo);
+  color: var(--blanco);
+}
+
+.servicios {
+  padding: 2rem 0 3rem;
+}
+
+.servicios h2 {
+  margin-bottom: 2rem;
+}
+
+.tarjeta {
+  background-color: var(--peony);
+  border-radius: var(--radio);
+  padding: 2rem;
+  height: 100%;
+}
+
+.tarjeta h3 {
+  color: var(--rojo);
+}
+
+.estandares {
+  padding-bottom: 2rem;
+}
+
+.banda {
+  background-color: var(--rojo);
+  color: var(--blanco);
+  border-radius: var(--radio);
+  padding: 3rem 2rem;
+}
+
+.banda h2,
+.banda h3 {
+  color: var(--blanco);
+}
+
+.banda ul {
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+/* Páginas interiores */
+.pagina {
+  padding: 2rem 0 3rem;
+}
+
+.pagina h1 {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.pagina .intro {
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+  max-width: 60ch;
+}
+
+.pagina h2 {
+  margin-top: 2rem;
+}
+
+.imagen-salon {
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+  border-radius: var(--radio);
+  margin-bottom: 1.5rem;
+}
+
+.lista-valores li {
+  margin-bottom: 0.5rem;
+}
+
+.tabla-redonda {
+  border-radius: var(--radio);
+  border: 2px solid var(--peony);
+}
+
+.tabla-precios {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-precios caption {
+  caption-side: top;
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+}
+
+.tabla-precios thead th {
+  background-color: var(--espresso);
+  color: var(--blanco);
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+.tabla-precios td {
+  padding: 0.75rem 1rem;
+}
+
+.tabla-precios tbody tr:nth-child(even) {
+  background-color: var(--peony);
+}
+
+.barra-lateral {
+  background-color: var(--peony);
+  border-radius: var(--radio);
+  padding: 1.75rem;
+}
+
+.barra-lateral h2 {
+  margin-top: 0;
+  font-size: 1.7rem;
+}
+
+.lista-horario {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+}
+
+.lista-horario li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--espresso);
+}
+
+.lista-horario li:first-child {
+  font-weight: 600;
+}
+
+/* Catálogo */
+.tarjeta-catalogo {
+  position: relative;
+  background-color: var(--peony);
+  border-radius: var(--radio);
+  overflow: hidden;
+  height: 100%;
+}
+
+.tarjeta-catalogo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.tarjeta-catalogo .cuerpo {
+  padding: 1.5rem;
+}
+
+.tarjeta-catalogo h2 {
+  font-size: 1.7rem;
+  margin: 0 0 0.5rem;
+}
+
+.tarjeta-catalogo:hover {
+  outline: 3px solid var(--rojo);
+}
+
+.precio {
+  font-weight: 500;
+  color: var(--rojo);
+  margin: 0;
+}
+
+/* "Nuevo" de una opción del catalogo */
+.nuevo {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background-color: var(--rojo);
+  color: var(--blanco);
+  font-weight: 500;
+  font-size: 0.85rem;
+  padding: 0.25rem 1rem;
+  border-radius: 50rem;
+}
+
+/* Contacto */
+address {
+  font-style: normal;
+}
+
+.imagen-mapa {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radio);
+}
+
+.redes {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 1.25rem;
+}
+
+/* Pie de página */
+#pie {
+  background-color: var(--espresso);
+  color: var(--blanco);
+  border-radius: 2rem 2rem 0 0;
+  padding: 3rem 0 1.5rem;
+  margin-top: 2rem;
+}
+
+#pie h2 {
+  color: var(--peony);
+  font-size: 1.5rem;
+}
+
+#pie a {
+  color: var(--blanco);
+}
+
+#pie a:hover {
+  color: var(--peony);
+}
+
+.pie-marca {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.pie-copy {
+  border-top: 1px solid var(--peony);
+  margin: 2rem 0 0;
+  padding-top: 1rem;
+  font-size: 0.85rem;
+}
+
+/* Testimonios y parte de reserva */
+.tarjeta .autora {
+  font-weight: 500;
+  margin: 1rem 0 0;
+}
+
+.banda .boton {
+  background-color: var(--blanco);
+  border-color: var(--blanco);
+  color: var(--espresso);
+}
+
+.banda .boton:hover {
+  background-color: var(--peony);
+  border-color: var(--peony);
+  color: var(--espresso);
+}
+
+
+.hero {
+  background: linear-gradient(180deg, var(--peony) 0%, var(--blanco) 100%)
+}
+
+.panel-hero {
+  background-co
